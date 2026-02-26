@@ -19,5 +19,5 @@ server.use(router) //rotas na prota 3000
 
 server.listen(8000, () => {
   console.log("Bienvenido a la API.")
-	console.log("API disponible a través del enlace: http://localhost:8000")
+	console.log("API disponible por: http://localhost:8000")
 })
